@@ -10,12 +10,12 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Platform } from "react-native";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCuBKsl5fDiAaOTcJpzhBHwMUJoPtPMVis",
-  authDomain: "hardwarerentalapp.firebaseapp.com",
-  projectId: "hardwarerentalapp",
-  storageBucket: "hardwarerentalapp.firebasestorage.app",
-  messagingSenderId: "279339083709",
-  appId: "1:279339083709:web:3dcd0b1eb84ec4f977d4d4",
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: "",
 };
 
 // Prevent re-initializing app on Fast Refresh
