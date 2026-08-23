@@ -1,0 +1,86 @@
+// src/data/demoProducts.js
+// Demo/mock "API" data — shown when there are no products in Firestore.
+// For a real backend, add documents to the Firestore "products" collection
+// using this same shape, and the app will automatically load from Firestore.
+
+export const CATEGORIES = ["All", "RAM", "Mouse", "Keyboard", "Monitor", "SSD/HDD", "Laptop", "GPU"];
+
+export const demoProducts = [
+  {
+    id: "p1",
+    name: "Corsair Vengeance 16GB DDR4 RAM",
+    category: "RAM",
+    image: "https://images.unsplash.com/photo-1591405351990-4726e331f141?w=600",
+    description: "3200MHz, low-latency, high performance desktop RAM. Perfect for gaming and multitasking.",
+    stock: 25,
+    buyPrice: 4200,
+    rent: { week: 250, month: 700, year: 6000 },
+    available: true,
+  },
+  {
+    id: "p2",
+    name: "Logitech G102 Gaming Mouse",
+    category: "Mouse",
+    image: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600",
+    description: "RGB lightsync, 8000 DPI optical sensor, lightweight gaming mouse.",
+    stock: 40,
+    buyPrice: 1200,
+    rent: { week: 80, month: 220, year: 2000 },
+    available: true,
+  },
+  {
+    id: "p3",
+    name: "Mechanical Keyboard - Redragon K552",
+    category: "Keyboard",
+    image: "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=600",
+    description: "Blue switch mechanical keyboard, backlit, compact 87-key layout.",
+    stock: 18,
+    buyPrice: 2800,
+    rent: { week: 150, month: 450, year: 4200 },
+    available: true,
+  },
+  {
+    id: "p4",
+    name: "Samsung 24-inch Full HD Monitor",
+    category: "Monitor",
+    image: "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600",
+    description: "75Hz refresh rate, IPS panel, slim bezel. Best for office and home use.",
+    stock: 12,
+    buyPrice: 11500,
+    rent: { week: 700, month: 2000, year: 18000 },
+    available: true,
+  },
+  {
+    id: "p5",
+    name: "WD Blue 1TB SSD",
+    category: "SSD/HDD",
+    image: "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600",
+    description: "SATA III, fast boot & load times, reliable storage upgrade.",
+    stock: 30,
+    buyPrice: 6500,
+    rent: { week: 400, month: 1100, year: 9500 },
+    available: true,
+  },
+  {
+    id: "p6",
+    name: 'HP Pavilion Laptop 15.6"',
+    category: "Laptop",
+    image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600",
+    description: "Intel i5, 8GB RAM, 512GB SSD - great for business, study, and office use.",
+    stock: 6,
+    buyPrice: 62000,
+    rent: { week: 3500, month: 9500, year: 85000 },
+    available: true,
+  },
+  {
+    id: "p7",
+    name: "NVIDIA RTX 3060 Graphics Card",
+    category: "GPU",
+    image: "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600",
+    description: "12GB GDDR6, powerful GPU for gaming and rendering workloads.",
+    stock: 5,
+    buyPrice: 34000,
+    rent: { week: 2200, month: 6500, year: 60000 },
+    available: true,
+  },
+];
